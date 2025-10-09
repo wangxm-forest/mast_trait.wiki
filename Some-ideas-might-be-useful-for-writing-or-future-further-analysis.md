@@ -2,3 +2,4 @@
 
 * Traits as covariate with species distribution
 
+* Use traits related to different hypotheses and check on the weights for different hypotheses. Or treat each masting theory as separate component processes in a mixture model for masting status.
